@@ -26,7 +26,7 @@ The project uses two Excel tables containing customer and order records:
 | `orders 1.xlsx` | Order transaction data: `order_id`, `user_id`, `order_date`, `order_status`, `total_amount` |
 
 
-Open HTML report https://iren76025-ctrl.github.io/python-users-retention-cohort-analysis/
+Open HTML report
 
 ## Repository Structure
 
