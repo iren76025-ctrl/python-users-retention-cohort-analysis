@@ -12,6 +12,10 @@ This project analyzes customer acquisition dynamics, sales performance, and coho
 * **Google Colab / Jupyter Notebook**
 * **GitHub** for project publication and GitHub Pages hosting
 
+Open in Google Colab https://colab.research.google.com/drive/16JNofnA7EQ0S1o_Kme-jhgCNkLJOP_uh
+
+
+
 ## Dataset
 
 The project uses two Excel tables containing customer and order records:
@@ -20,6 +24,9 @@ The project uses two Excel tables containing customer and order records:
 | :--- | :--- |
 | `users.xlsx` | Customer profile data: `user_id`, registration/acquisition details |
 | `orders 1.xlsx` | Order transaction data: `order_id`, `user_id`, `order_date`, `order_status`, `total_amount` |
+
+
+Open HTML report 
 
 ## Repository Structure
 
